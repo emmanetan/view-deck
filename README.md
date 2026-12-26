@@ -1,6 +1,6 @@
 # View Deck
 
-Turn an old Android phone or tablet into a control deck for your Windows PC. Tap a key to open
+Turn an Android phone or tablet into a control deck for your Windows PC. Tap a key to open
 an app, mute your mic, change the volume, switch a scene in OBS and much more.
 
 **[Download for Windows](https://github.com/emmanetan/view-deck/releases/latest/download/View-Deck-Windows.zip)**
