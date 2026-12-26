@@ -28,8 +28,8 @@ an app, mute your mic, change the volume, switch a scene in OBS and much more.
 - Keys for apps, websites, folders, shortcuts, text, sound, media and Windows
 - Hold the mic key to mute, let go to unmute
 - OBS Studio: scenes, sources, audio, streaming and recording
-- Widgets: clocks, weather, GIFs, audio visualizer, now playing, battery, CPU, temperature
-  and timers
+- Widgets: clocks, weather, GIFs, audio visualizer, now playing, battery, CPU, GPU,
+  RAM, network speed, temperature and timers
 - Profiles that change with the app you use, solid, glass or flat keys, and your own wallpapers
 
 ## Updates
