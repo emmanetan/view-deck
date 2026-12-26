@@ -4,7 +4,7 @@ Turn an Android phone or tablet into a control deck for your Windows PC. Tap a k
 an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs and much more.
 
 **[Download for Windows](https://github.com/emmanetan/view-deck/releases/latest/download/View-Deck-Windows.zip)**
-&nbsp;·&nbsp; [Phone app only (.apk)](https://github.com/emmanetan/view-deck/releases/latest/download/view-deck.apk)
+&nbsp;·&nbsp; [Download for Android(.apk)](https://github.com/emmanetan/view-deck/releases/latest/download/view-deck.apk)
 &nbsp;·&nbsp; [All versions](https://github.com/emmanetan/view-deck/releases)
 
 ## What you need
@@ -32,11 +32,6 @@ an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs an
   RAM, network speed, temperature and timers
 - Profiles that change with the app you use, solid, glass or flat keys, and your own wallpapers
 
-## Updates
-
-View Deck looks here for a new version twice a day and asks before it installs one. It updates
-your phone or tablet as well. Nothing has to be uninstalled, and your keys stay.
-
 ## Privacy
 
 There is no account. Your phone talks to your PC directly, and every message is encrypted.
@@ -45,5 +40,4 @@ versions.
 
 ---
 
-Developed by EN Studio ([@emmanetan](https://github.com/emmanetan)). App names and logos belong
-to their owners. Licenses of the parts from others are in the app folder.
+Developed by EN Studio ([@emmanetan](https://github.com/emmanetan)). Licenses of the parts from others are in the app folder.
