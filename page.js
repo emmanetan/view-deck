@@ -20,7 +20,7 @@
     ['keyboard', 'Press a shortcut', 'Any keys you would press yourself, in one tap.'],
     ['mail', 'Type for you', 'An address, a reply or a line of code.'],
     ['volume', 'Change the sound', 'Louder, quieter, play, pause and skip.'],
-    ['live', 'Run OBS', 'Scenes, sources, audio, streaming and recording.'],
+    ['live', 'Run OBS or Streamlabs', 'Scenes, sources, audio, streaming and recording.'],
     ['folder', 'Hold more keys', 'Put a whole page of keys behind one.'],
     ['layers', 'Follow your apps', 'Another app in front, another set of keys.'],
     ['lock', 'Look after the PC', 'Lock it, put it to sleep or take a screenshot.'],
