@@ -1,4 +1,7 @@
-# View Deck
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.webp">
+  <img src="banner-light.webp" alt="View Deck" width="100%">
+</picture>
 
 [![Security: SkillsLLM](https://skillsllm.com/security-check/badge.svg?owner=emmanetan&repo=view-deck)](https://skillsllm.com/security-check/rCxwCkS6BjBn)
 [![GitHub Tag][image-3]][tags]
