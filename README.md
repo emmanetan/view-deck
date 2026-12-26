@@ -20,8 +20,8 @@ an app, mute your mic, change the volume, switch a scene in OBS and much more.
 2. Open `ViewDeck.exe`. Windows may say that it protected your PC, because the app is not
    signed. Click **More info**, then **Run anyway**.
 3. When Windows asks about the network, click **Allow**.
-4. In View Deck, open **Phones**, then **Add a phone**, and follow the steps. It puts the app
-   on your phone too.
+4. In View Deck, open **Devices**, then **Add a device**, and follow the steps. It puts the app
+   on your phone or tablet too.
 
 ## What it can do
 
@@ -35,8 +35,7 @@ an app, mute your mic, change the volume, switch a scene in OBS and much more.
 ## Updates
 
 View Deck looks here for a new version twice a day and asks before it installs one. It updates
-your phone as well. Nothing has to be uninstalled, and your keys stay. You can turn this off
-under **Settings**, **General**.
+your phone or tablet as well. Nothing has to be uninstalled, and your keys stay.
 
 ## Privacy
 
