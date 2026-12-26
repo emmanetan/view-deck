@@ -30,7 +30,7 @@ an app, mute your mic, change the volume, switch a scene in OBS and much more.
 - OBS Studio: scenes, sources, audio, streaming and recording
 - Widgets: clocks, weather, GIFs, audio visualizer, now playing, battery, CPU, temperature
   and timers
-- Profiles that change with the app you use, solid and glass keys, and your own wallpapers
+- Profiles that change with the app you use, solid, glass or flat keys, and your own wallpapers
 
 ## Updates
 
