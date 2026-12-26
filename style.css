@@ -100,7 +100,7 @@ code{font:inherit;font-weight:600;white-space:nowrap}
 .keys{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;grid-template:repeat(3,calc(104*var(--u)))/repeat(5,calc(104*var(--u)));gap:calc(8*var(--u))}
 .key{position:relative;display:grid;place-content:center;justify-items:center;gap:calc(7*var(--u));padding:0;border:0;border-radius:calc(27*var(--u));color:#fff;font:600 calc(14.5*var(--u))/1.1 Barlow,sans-serif;cursor:pointer;touch-action:manipulation;-webkit-touch-callout:none;user-select:none;overflow:hidden;transition:transform .09s ease-out,background-color .15s;background:linear-gradient(#ffffff42,#ffffff1c 46%,#ffffff26);box-shadow:inset 0 0 0 1px #ffffff52,inset 0 1px 0 #ffffff80}
 [data-paper=black] .key{background:linear-gradient(#36383d,#0d0e11 48%,#17181b)}
-.key svg{width:calc(38*var(--u));height:calc(38*var(--u))}.key img{width:calc(50*var(--u));pointer-events:none}
+.key svg{width:calc(38*var(--u));height:calc(38*var(--u))}.key img{width:calc(50*var(--u));border-radius:0;pointer-events:none}
 .key:active,.key.down{transform:scale(.93)}
 .key:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:calc(27*var(--u))}
 [data-look=solid] .glass{background:#0a0b0e}
@@ -108,6 +108,14 @@ code{font:inherit;font-weight:600;white-space:nowrap}
 [data-look=solid] .key.w{color:var(--ink)}
 .key.red.red{background:linear-gradient(#b23a37,#8d1b1b) padding-box,#17191f border-box}
 .key.on.on{background:linear-gradient(#fff,#dfe3ec) padding-box,#17191f border-box;color:var(--ink)}
+/* Flat keys are only a color and a big icon, like in the app. The names stay for screen readers. */
+[data-look=flat] .glass{background:#0a0b0e}[data-look=flat] .glass::before{display:none}
+[data-look=flat] .keys{grid-template:repeat(3,calc(99.7*var(--u)))/repeat(5,calc(99.7*var(--u)));gap:calc(14.4*var(--u))}
+[data-look=flat] .key{background:#16181e;box-shadow:none;border-radius:calc(17.5*var(--u))}
+[data-look=flat] .key:not(.time)>span{display:none}
+[data-look=flat] .key svg{width:calc(55*var(--u));height:calc(55*var(--u))}[data-look=flat] .key:not(.cat) img{width:calc(65*var(--u))}
+[data-look=flat] .key:active,[data-look=flat] .key.down{background:#30323a}
+[data-look=flat] .key.red.red{background:#c22f2b}[data-look=flat] .key.on.on{background:#fff}
 .key.cat{grid-area:1/4/3/6}.key.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .key.time{grid-area:3/4/4/6;font-size:calc(14*var(--u));gap:calc(2*var(--u))}.key.time time{font:600 calc(50*var(--u))/1 "Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums}
 .off{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:calc(8*var(--u));background:#000c;font:600 max(17px,24*var(--u)) "Barlow Semi Condensed",sans-serif;opacity:0;visibility:hidden;transition:.25s}.off svg{width:calc(40*var(--u));height:calc(40*var(--u))}

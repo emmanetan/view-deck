@@ -74,7 +74,7 @@
     volume() { volume = volume >= 100 ? 20 : volume + 20; label('volume', 'volume', `Volume ${volume}%`); pill('volume', `${volume}%<u style="--v:${volume}%"></u>`); say(`The PC is at ${volume}% now.`); },
     play() { playing = !playing; $('.song').classList.toggle('on', playing); label('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play'); $('#k-play').classList.toggle('on', playing); say(playing ? 'Evening Lights is playing. You just can\'t hear it here.' : 'Paused.'); },
     scene() { camera = !camera; front('obs'); showScene(); say(`OBS shows the ${camera ? 'camera' : 'game'} now.`); },
-    live() { live = live ? 0 : Date.now(); front('obs'); showLive(); say(live ? 'You are live. The key shows how long.' : 'The stream has ended.'); },
+    live() { live = live ? 0 : Date.now(); front('obs'); showLive(); say(!live ? 'The stream has ended.' : body.dataset.look === 'flat' ? 'You are live.' : 'You are live. The key shows how long.'); },
     lock() { lock(true); },
     cat() { say('GIFs play right on the key.'); },
     time() { say('A clock is a key too. It comes in several sizes.'); },
