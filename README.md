@@ -5,7 +5,7 @@
 Turn an Android phone or tablet into a control deck for your Windows PC. Tap a key to open
 an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs and much more.
 
-**[Download for Windows](https://github.com/emmanetan/view-deck/releases/latest/download/View-Deck-Windows.zip)**
+**[Download for Windows](https://github.com/emmanetan/view-deck/releases/latest/download/View-Deck-Setup.exe)**
 &nbsp;·&nbsp; [Download for Android(.apk)](https://github.com/emmanetan/view-deck/releases/latest/download/view-deck.apk)
 &nbsp;·&nbsp; [All versions](https://github.com/emmanetan/view-deck/releases)
 
@@ -17,10 +17,9 @@ an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs an
 
 ## Start
 
-1. Download the file for Windows and unpack it to a folder that you keep, for example
-   `C:\View Deck`.
-2. Open `ViewDeck.exe`. Windows may say that it protected your PC, because the app is not
-   signed. Click **More info**, then **Run anyway**.
+1. Download the file for Windows and open it. Windows may say that it protected your PC,
+   because the app is not signed. Click **More info**, then **Run anyway**.
+2. Click **Install**. It takes a few seconds, and then View Deck opens.
 3. When Windows asks about the network, click **Allow**.
 4. In View Deck, open **Devices**, then **Add a device**, and follow the steps. It puts the app
    on your phone or tablet too.
