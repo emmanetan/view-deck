@@ -12,8 +12,8 @@ Without written permission from EN Studio, you may not:
 - sell View Deck or ask money for it
 - put its files on other download sites
 - share changed copies of it, or offer it under another name
-- use the name View Deck or its icon as if they were yours
-- take the app apart to copy or change it, except where the law allows that
+- use the View Deck icon as if they were yours
+
 
 Parts from others:
 View Deck contains parts made by others, such as Flutter, Android Debug Bridge (ADB), the
