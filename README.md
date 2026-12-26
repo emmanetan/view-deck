@@ -7,8 +7,6 @@
 [![GitHub Tag][image-3]][tags]
 [![GitHub Release][image-4]][latest]
 
-[![View Deck landing page](view-deck-banner.webp)](https://emmanetan.github.io/view-deck/)
-
 Turn an Android phone or tablet into a control deck for your Windows PC. Tap a key to open
 an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs and much more.
 
