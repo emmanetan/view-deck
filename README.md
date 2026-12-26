@@ -45,5 +45,5 @@ versions.
 
 ---
 
-Made by Emmanuel Nate ([@emmanetan](https://github.com/emmanetan)). App names and logos belong
+Developed by EN Studio ([@emmanetan](https://github.com/emmanetan)). App names and logos belong
 to their owners. Licenses of the parts from others are in the app folder.
