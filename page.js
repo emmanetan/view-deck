@@ -84,6 +84,14 @@
   $('#unlock').addEventListener('click', () => { lock(false); $('#k-lock').focus({preventScroll: true}); });
   for (const f of ['look', 'paper']) $(`#${f}s`).addEventListener('change', e => { body.dataset[f] = e.target.value; });
 
+  // Not everyone has a mail program, so the address can be copied too.
+  $('#copy').addEventListener('click', async e => {
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText($('#mail').textContent); b.textContent = 'Copied'; }
+    catch { getSelection().selectAllChildren($('#mail')); b.textContent = 'Selected, press Ctrl + C'; }
+    setTimeout(() => { b.textContent = 'Copy address'; }, 2500);
+  });
+
   label('volume', 'volume', `Volume ${volume}%`); label('play', null, 'Play'); label('mic', 'mic', 'Mic on');
   showLive(); showScene(); windows(); now(); setInterval(now, 1000);
 }
@@ -92,7 +100,7 @@
 // dragged, or clicked above and below.
 if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
   const doc = document.documentElement, bar = document.querySelector('#scroller'), thumb = bar.firstElementChild, edge = 6;
-  const dark = [...document.querySelectorAll('.mic,.widgets,footer')];
+  const dark = [...document.querySelectorAll('.mic,.widgets,.support,footer')];
   let size = 0, room = 0, far = 0, grab = null;
   const move = () => {
     const top = edge + (far ? room * scrollY / far : 0), middle = top + size / 2;
