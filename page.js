@@ -87,3 +87,39 @@
   label('volume', 'volume', `Volume ${volume}%`); label('play', null, 'Play'); label('mic', 'mic', 'Mic on');
   showLive(); showScene(); windows(); now(); setInterval(now, 1000);
 }
+
+// The scroll bar. Wheel, keys and touch work as always; this shows where you are, and can be
+// dragged, or clicked above and below.
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+  const doc = document.documentElement, bar = document.querySelector('#scroller'), thumb = bar.firstElementChild, edge = 6;
+  const dark = [...document.querySelectorAll('.mic,.widgets,footer')];
+  let size = 0, room = 0, far = 0, grab = null;
+  const move = () => {
+    const top = edge + (far ? room * scrollY / far : 0), middle = top + size / 2;
+    thumb.style.transform = `translateY(${top}px)`;
+    // White on the dark parts of the page, black on the others.
+    bar.classList.toggle('light', dark.some(d => { const r = d.getBoundingClientRect(); return r.top < middle && r.bottom > middle; }));
+  };
+  const measure = () => {
+    far = Math.max(0, doc.scrollHeight - innerHeight);
+    size = Math.max(56, (innerHeight - 2 * edge) * innerHeight / doc.scrollHeight);
+    room = innerHeight - 2 * edge - size;
+    thumb.style.height = size + 'px';
+    doc.classList.toggle('bar', far > 0);
+    move();
+  };
+  bar.addEventListener('pointerdown', e => {
+    if (e.button) return;
+    e.preventDefault();
+    if (e.target !== thumb) return scrollBy({top: (e.clientY < thumb.getBoundingClientRect().top ? -.9 : .9) * innerHeight});
+    grab = {y: e.clientY, at: scrollY};
+    bar.setPointerCapture(e.pointerId);
+    bar.classList.add('drag');
+  });
+  bar.addEventListener('pointermove', e => { if (grab) scrollTo({top: grab.at + (e.clientY - grab.y) * far / room, behavior: 'instant'}); });
+  for (const t of ['pointerup', 'pointercancel']) bar.addEventListener(t, () => { grab = null; bar.classList.remove('drag'); });
+  addEventListener('scroll', move, {passive: true});
+  addEventListener('resize', measure);
+  new ResizeObserver(measure).observe(document.body);
+  measure();
+}

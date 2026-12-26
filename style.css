@@ -6,7 +6,15 @@
 [data-paper=graphite]{--desk:#a3aabb;--plum:#20242d}
 [data-paper=black]{--desk:#c8cbd2;--plum:#15171c}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scrollbar-color:var(--ink) #0000}
+/* Our own scroll bar lies over the page, so the colors reach the edge. page.js moves it.
+   Phones and pages without scripts keep the one of the browser. */
+.bar{scrollbar-width:none}.bar::-webkit-scrollbar{display:none}
+#scroller{display:none;position:fixed;z-index:50;inset:0 0 0 auto;width:20px;touch-action:none}
+.bar #scroller{display:block}
+#scroller i{position:absolute;top:0;right:5px;width:8px;border-radius:9px;background:var(--ink);box-shadow:0 0 0 2px #fff;transition:width .14s,right .14s,background .14s,box-shadow .14s}
+#scroller.light i{background:#fff;box-shadow:0 0 0 2px var(--ink)}
+#scroller:hover i,#scroller.drag i{width:12px;right:4px}
 body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4,.brand{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:600;text-wrap:balance;margin:0}
 h1{font-size:clamp(42px,6vw,76px);line-height:1;letter-spacing:-.015em}
