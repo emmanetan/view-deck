@@ -1,6 +1,8 @@
 # View Deck
 
 [![Security: SkillsLLM](https://skillsllm.com/security-check/badge.svg?owner=emmanetan&repo=view-deck)](https://skillsllm.com/security-check/rCxwCkS6BjBn)
+[![GitHub Tag][image-3]][tags]
+[![GitHub Release][image-4]][latest]
 
 [![View Deck landing page](view-deck-banner.webp)](https://emmanetan.github.io/view-deck/)
 
@@ -44,3 +46,8 @@ versions.
 ---
 
 Developed by EN Studio ([@emmanetan](https://github.com/emmanetan)). Licenses of the parts from others are in the app folder.
+
+[image-3]: https://img.shields.io/github/v/tag/emmanetan/view-deck
+[image-4]: https://img.shields.io/github/v/release/emmanetan/view-deck
+[tags]: https://github.com/emmanetan/view-deck/tags
+[latest]: https://github.com/emmanetan/view-deck/releases/latest
