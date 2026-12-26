@@ -180,6 +180,7 @@ details p{padding-bottom:22px;color:var(--soft)}
 footer{background:var(--ink);color:#fff;padding-block:44px}
 footer .wrap{display:grid;gap:10px}footer .small{color:#b4bac8;max-width:80ch}footer .brand img{border-radius:9px;box-shadow:0 0 0 1px #4a4f5b}
 
+@media(max-width:1280px){.intro .btn{padding-inline:14px;gap:8px}}
 @media(max-width:960px){.what ul{grid-template-columns:repeat(2,1fr)}.ask{grid-template-columns:1fr}}
 @media(max-width:760px){
   .top nav a:not(:last-child){display:none}
