@@ -131,3 +131,28 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
   new ResizeObserver(measure).observe(document.body);
   measure();
 }
+
+// The privacy policy opens over the page, so you stay where you are. The Back button closes it
+// too. The text is only in privacy.html; the link opens that page if it can't be loaded here.
+{
+  const box = document.querySelector('#privacy'), sheet = box.querySelector('.sheet'), link = document.querySelector('footer a[href="privacy.html"]');
+  const here = () => location.hash === '#privacy';
+  let text;
+  const load = () => text ??= fetch('privacy.html').then(r => r.ok ? r.text() : Promise.reject(r.status)).then(t => {
+    sheet.replaceChildren(document.importNode(new DOMParser().parseFromString(t, 'text/html').querySelector('.paper'), true));
+  }).catch(e => { text = null; throw e; });
+  const show = async () => {
+    try { await load(); } catch { return location.replace('privacy.html'); }
+    if (!here() || box.open) return;
+    box.showModal(); sheet.scrollTop = 0;
+  };
+  link.addEventListener('pointerenter', () => load().catch(() => {}));
+  link.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault(); history.pushState({privacy: true}, '', '#privacy'); show();
+  });
+  box.addEventListener('click', e => { if (e.target === box) box.close(); });
+  box.addEventListener('close', () => { if (here()) history.state?.privacy ? history.back() : history.replaceState(null, '', location.pathname); });
+  addEventListener('popstate', () => { if (here()) show(); else if (box.open) box.close(); });
+  if (here()) show();
+}
