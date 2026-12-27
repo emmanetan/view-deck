@@ -4,8 +4,9 @@
 </picture>
 
 [![Security: SkillsLLM](https://skillsllm.com/security-check/badge.svg?owner=emmanetan&repo=view-deck)](https://skillsllm.com/security-check/rCxwCkS6BjBn)
-[![GitHub Tag][image-3]][tags]
-[![GitHub Release][image-4]][latest]
+[![GitHub Tag](https://img.shields.io/github/v/tag/emmanetan/view-deck)](https://github.com/emmanetan/view-deck/tags)
+[![GitHub Release](https://img.shields.io/github/v/release/emmanetan/view-deck)](https://github.com/emmanetan/view-deck/releases/latest)
+[![Views](https://hits.sh/github.com/emmanetan/view-deck.svg?label=views&color=007ec6)](https://hits.sh/github.com/emmanetan/view-deck/)
 
 Turn an Android phone or tablet into a control deck for your Windows PC. Tap a key to open
 an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs and much more.
