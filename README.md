@@ -9,7 +9,8 @@
 [![Views](https://hits.sh/github.com/emmanetan/view-deck.svg?label=views&color=007ec6)](https://hits.sh/github.com/emmanetan/view-deck/)
 
 Turn an Android phone or tablet into a control deck for your Windows PC. Tap a key to open
-an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs and much more.
+an app, mute your mic, change the volume, switch a scene in OBS, Streamlabs or TikTok LIVE
+Studio and much more.
 
 **[Download for Windows](https://github.com/emmanetan/view-deck/releases/latest/download/View-Deck-Setup.exe)**
 &nbsp;·&nbsp; **[Download for Android(.apk)](https://github.com/emmanetan/view-deck/releases/latest/download/view-deck.apk)**
@@ -35,6 +36,8 @@ an app, mute your mic, change the volume, switch a scene in OBS or Streamlabs an
 - Keys for apps, websites, folders, shortcuts, text, sound, media and Windows
 - Hold the mic key to mute, let go to unmute
 - OBS Studio and Streamlabs Desktop: scenes, sources, audio, streaming and recording
+- TikTok LIVE Studio: start and end your LIVE, mic, camera, recording, scenes and sound
+  effects, with hotkeys that you set once
 - Widgets: clocks, weather, GIFs, audio visualizer, now playing, battery, CPU, GPU,
   RAM, network speed, temperature and timers
 - Profiles that change with the app you use, solid, glass or flat keys, and your own wallpapers
